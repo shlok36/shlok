@@ -145,7 +145,7 @@
     let saidSorry=false;
     sorryBtn.onclick=()=>{ saidSorry=true; sorryBtn.textContent="Thank you ❤️"; sorryBtn.disabled=true; }
     nextBtn.onclick=()=>{
-      if(!saidSorry){ nextBtn.textContent="Say sorry first ☝️"; setTimeout(()=>nextBtn.textContent="Next →",1500); return; }
+      if(!saidSorry){ nextBtn.textContent=" phle maaf kijiye ☝️"; setTimeout(()=>nextBtn.textContent="Next →",1500); return; }
       step1.classList.add('hidden'); step2.classList.remove('hidden');
     }
 
